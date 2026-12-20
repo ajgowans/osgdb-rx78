@@ -2,7 +2,7 @@
 
 Collection of Bandai RX-78 software for MiSTer.
 
-**Review collection.** This database is intended for file review before inclusion in the public Update All menu.
+Includes 16 verified cartridge images. ABC Word Game, Creative Graphics, Excite Tennis and Sekigahara were sourced and prepared from Gaming Alexandria and the MiSTer cartridge collection. Rengo Kantai is outstanding. The core has no cassette support; original cassette and Zerosen chip dumps are preserved locally for future review. Enable EXT RAM in the core OSD for 32 KiB cartridges. Hardware testing of the added files remains pending.
 
 ### How to install after the database is published
 
